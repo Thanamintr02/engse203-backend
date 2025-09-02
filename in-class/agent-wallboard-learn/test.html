@@ -1,0 +1,7 @@
+<!-- test.html -->
+<script>
+fetch('http://localhost:3002/api/agents')
+.then(res => res.json())
+.then(data => console.log('OK', data))
+.catch(err => console.error('CORS Error:', err));
+</script>
